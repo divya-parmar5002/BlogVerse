@@ -1,4 +1,4 @@
-from dependencies.database import SessionLocal
+from database.connection import SessionLocal
 def get_db():
     db=SessionLocal()
     try:
